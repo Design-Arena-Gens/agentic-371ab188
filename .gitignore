@@ -915,3 +915,7 @@ config/database.yml
 *.zip
 
 # ===== END =====
+# Re-include essential configuration assets
+!package.json
+!tsconfig.json
+!.eslintrc.json
